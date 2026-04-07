@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "SeatSync",
+    "slug": "seatsync-campus-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#043C5C",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.seatsync.campusapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#043C5C"
+      },
+      "package": "com.seatsync.campusapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "scheme": "seatsync"
+  }
+}
